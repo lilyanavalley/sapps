@@ -1,0 +1,19 @@
+[package]
+name = "sapps"
+authors = ["Lily Ana Valley <hi@lilyvalley.dev>"]
+description = "sync apps and files between workstations"
+edition = "2024"
+version = "0.1.0"
+
+[dependencies]
+ratatui = "0.30.0"
+color-eyre = "0.6.5"
+arboard = "3.6.1"
+crossterm = "0.29"
+libp2p = "*"
+clap = { version = "4.5.48", features = ["derive"] }
+log = "0.4.28"
+pretty_env_logger = "0.5.0"
+directories = "6.0.0"
+uuid = { version = "*", features = ["v4"] }
+daemonize = "0.5.0"
